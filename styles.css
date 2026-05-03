@@ -1,0 +1,19 @@
+:root{
+  --indigo:#14324f;
+  --indigo2:#0e2438;
+  --gold:#d6b24c;
+  --gold2:#f0d38a;
+  --wood:#6b4a2f;
+  --paper:#f4efe4;
+  --silver:#d8dbe2;
+}
+html,body{height:100%;}
+body{
+  margin:0;
+  overflow:hidden;
+  background:linear-gradient(180deg,var(--indigo2),var(--indigo) 55%,#0b1825);
+  color:var(--paper);
+  font-family:system-ui,-apple-system,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  user-select:none;
+}
+canvas{width:100vw;height:100vh;display:block;touch-action:none;}
